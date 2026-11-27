@@ -2,9 +2,9 @@ module github.com/c1ayooo/4zwebshell
 
 go 1.26.0
 
-require github.com/c1ayooo/cyber v0.0.0
+require github.com/chainreactors/cyber v0.0.0
 
-require github.com/c1ayooo/cyber/aop v0.0.0
+require github.com/chainreactors/cyber/aop v0.0.0
 
 require (
 	github.com/aymanbagabas/go-pty v0.2.3 // indirect
@@ -27,6 +27,6 @@ require (
 // (core/tool, core/extension, aop), so they build against the fork checkout.
 // The library package (webshell) depends on nothing outside the standard
 // library; 4zrcin and zrcin-node import it without pulling the harness.
-replace github.com/c1ayooo/cyber => ../cyber-harness
+replace github.com/chainreactors/cyber => ../cyber-harness
 
-replace github.com/c1ayooo/cyber/aop => ../cyber-harness/aop
+replace github.com/chainreactors/cyber/aop => ../cyber-harness/aop

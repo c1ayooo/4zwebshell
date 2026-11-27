@@ -20,8 +20,8 @@ import (
 	"unicode/utf8"
 
 	shell "github.com/c1ayooo/4zwebshell/webshell"
-	aop "github.com/c1ayooo/cyber/aop"
-	coretool "github.com/c1ayooo/cyber/core/tool"
+	aop "github.com/chainreactors/cyber/aop"
+	coretool "github.com/chainreactors/cyber/core/tool"
 )
 
 // Config configures the webshell tools.

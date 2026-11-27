@@ -7,7 +7,7 @@ import (
 	"context"
 
 	webtools "github.com/c1ayooo/4zwebshell/tools"
-	"github.com/c1ayooo/cyber/core/extension"
+	"github.com/chainreactors/cyber/core/extension"
 )
 
 // Config configures the extension. It mirrors the tools package's, so a

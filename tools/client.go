@@ -18,7 +18,7 @@ import (
 	"time"
 
 	shell "github.com/c1ayooo/4zwebshell/webshell"
-	"github.com/c1ayooo/cyber/core/operation"
+	"github.com/chainreactors/cyber/core/operation"
 )
 
 // shellRequestTimeout bounds one exchange with a target shell.
