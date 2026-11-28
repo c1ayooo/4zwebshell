@@ -1,6 +1,6 @@
 package tools
 
-// The tools the model calls to manage webshells (docs/18 of 4zrcin). They
+// The tools the model calls to manage webshells (docs/webshell.md). They
 // follow the harness's typed-tool template — Name/Description/Definition plus
 // Execute parsing arguments through coretool.ParseArgs — and the 4zreco tool
 // surface (list/register/exec/files/info/remove), so the model's vocabulary is

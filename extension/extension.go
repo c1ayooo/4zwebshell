@@ -1,4 +1,4 @@
-// Package webshell installs the webshell management tools (docs/18 of 4zrcin):
+// Package webshell installs the webshell management tools (docs/webshell.md):
 // the model registers shells, runs operations and manages files on them, while
 // the ledger and the sealed credential stay in the control plane.
 package extension
